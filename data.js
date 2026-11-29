@@ -96,6 +96,9 @@ export const webData = [{
   }, {
     name: "Сосчитать min max value для clamp()",
     link: "https://min-max-calculator.9elements.com/?16,24,320,1200"
+  }, {
+    name: "You-Dont-Need-JavaScript - крутые штуки, которые можно сделать только с CSS",
+    link: "https://github.com/you-dont-need/You-Dont-Need-JavaScript?tab=readme-ov-file#flip-grid"
   }]
 }, {
   name: "JS",
