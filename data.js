@@ -209,6 +209,9 @@ export const elementsData = [{
   }, {
     name: "Envato Elements",
     link: "https://elements.envato.com/ru/"
+  }, {
+    name: "Open Clipart - free SVG",
+    link: "https://openclipart.org/random"
   }]
 }, {
   name: "Текстуры",
